@@ -1,0 +1,17 @@
+# Fulcre
+
+> Hub de tecnologia para pequenas empresas no Brasil: sites, automações e agentes de IA 24h no WhatsApp, sistemas sob medida, dashboards e ferramentas prontas (Fulcre CRM e Fulcre Zap).
+
+- Site: https://fulcre.com.br/
+- Contato: contato@fulcre.com.br | WhatsApp +55 11 96313-1588
+- Endereço: Rua Guilherme Florence, 186, Campo Limpo, São Paulo/SP, 05797-320
+- Atendimento: segunda a sexta 9h às 18h, sábado 9h às 13h; clientes em todo o Brasil
+- Fundador: Giovanny Muniz Ventura
+- CNPJ: 69.603.600/0001-40
+
+## Páginas
+
+- [Início](https://fulcre.com.br/): produtos, serviços, como funciona, preços comparados e dúvidas
+- [As Regras da Fulcre](https://fulcre.com.br/regras/): compromissos com o cliente
+- [Política de Privacidade](https://fulcre.com.br/privacidade/)
+- [Termos de Uso](https://fulcre.com.br/termos/)
