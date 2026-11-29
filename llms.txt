@@ -1,6 +1,6 @@
 # Fulcre
 
-> Hub de tecnologia para pequenas empresas no Brasil: sites, automações e agentes de IA 24h no WhatsApp, sistemas sob medida, dashboards e ferramentas prontas (Fulcre CRM e Fulcre Zap).
+> Hub de tecnologia para pequenas empresas no Brasil: sites, automações e agentes de IA 24h no WhatsApp, sistemas sob medida, dashboards e ferramentas prontas (Fulcre CRM e Fulcre Zap). Preço comparado na tela, sem fidelidade, sem multa e com garantia de 30 dias nos produtos.
 
 - Site: https://fulcre.com.br/
 - Contato: contato@fulcre.com.br | WhatsApp +55 11 96313-1588
@@ -8,6 +8,33 @@
 - Atendimento: segunda a sexta 9h às 18h, sábado 9h às 13h; clientes em todo o Brasil
 - Fundador: Giovanny Muniz Ventura
 - CNPJ: 69.603.600/0001-40
+
+## Serviços sob medida (com proposta escrita: escopo, prazo e preço antes de pagar)
+
+- Sites: site que explica o que a empresa faz e leva o cliente ao WhatsApp; celular e computador, botão de WhatsApp e formulário de contato.
+- Automações e agentes de IA 24h: respondem clientes no WhatsApp, até fora do horário; tiram dúvidas, marcam horário e passam para uma pessoa quando precisa.
+- Sistemas: cadastro, agenda ou controle interno do jeito que a empresa trabalha, usado no navegador.
+- Dashboards e relatórios: vendas, atendimento e financeiro numa tela só, atualizados sozinhos.
+
+## Produtos prontos
+
+- Fulcre CRM: clientes e conversas de venda numa tela, sem planilha; na nuvem ou instalado no servidor/computador do cliente; cancela quando quiser, sem multa.
+- Fulcre Zap: manda confirmações e lembretes no WhatsApp sozinho; pagamento único; os dados ficam no computador do cliente.
+
+## As Regras da Fulcre (valem como contrato)
+
+- Preço travado e reajuste com teto escrito
+- Cancela quando quiser, sem multa e sem fidelidade
+- Seus dados são seus (exporta em planilha a qualquer hora)
+- Garantia de 30 dias nos produtos (100% do valor de volta, sem dizer o motivo)
+- Gente de verdade no suporte, pelo WhatsApp
+- Demonstração sem cartão
+
+## Dúvidas frequentes
+
+- Preciso entender de tecnologia? Não. A Fulcre configura, testa junto e explica sem termo técnico.
+- Quanto custa? Depende do que a empresa precisa; o site mostra o preço da Fulcre ao lado do que o mercado cobra, e nos serviços o valor fechado vem na proposta escrita.
+- Tem fidelidade ou multa? Não. No CRM cancela pelo painel ou WhatsApp; o Zap é pagamento único.
 
 ## Páginas
 
