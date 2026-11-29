@@ -3,7 +3,7 @@
 import { initMenu } from './menu.js?v=7';
 import { initBackground } from './bg.js?v=8';
 import { initCalc } from './calc.js?v=8';
-import { initWaModal } from './wa.js?v=7';
+import { initWaModal } from './wa.js?v=10';
 
 // T3: fundo. Camada estatica sempre; 3D animado so no computador, carregado depois do conteudo (bg.js).
 initBackground();

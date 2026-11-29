@@ -65,6 +65,7 @@ function submit(e) {
   const url = buildWaUrl(v.nome, v.assunto);
   const w = window.open(url, '_blank');
   if (w) { try { w.opener = null; } catch { /* sem acesso: segue */ } } else location.href = url; // pop-up bloqueado
+  if (window.dataLayer) window.dataLayer.push({ event: 'whatsapp_lead', necessidade: v.assunto, origem: ORIGEM });
   // 2) em paralelo, grava o contato. Falhar aqui nao impede nada (o WhatsApp ja abriu).
   const corpo = {
     nome: v.nome, whatsapp: v.dig, empresa: '', necessidade: v.assunto, consentimento: true,
