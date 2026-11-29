@@ -1,10 +1,11 @@
 # Fulcre
 
-> Toda a tecnologia que sua empresa precisa, num lugar só. Sites, automações, agentes de IA que atendem 24h, sistemas e ferramentas prontas, feitos para sua empresa vender mais, atender melhor e ficar organizada.
+> Fulcre é uma empresa brasileira de tecnologia para pequenas empresas, com sede em São Paulo/SP (CNPJ 69.603.600/0001-40), dona do site fulcre.com.br e dos produtos Fulcre CRM e Fulcre Zap. Atende todo o Brasil com sites, automações e agentes de IA 24h no WhatsApp, sistemas, dashboards e ferramentas prontas. Preço comparado na tela, sem fidelidade e com garantia de 30 dias nos produtos.
 
-Fulcre é uma empresa brasileira de tecnologia para pequenas empresas, com sede em São Paulo/SP (CNPJ 69.603.600/0001-40), dona do site fulcre.com.br e dos produtos Fulcre CRM e Fulcre Zap.
-
+- Slogan: Toda a tecnologia que sua empresa precisa, num lugar só.
+- Em uma frase: Sites, automações, agentes de IA que atendem 24h, sistemas e ferramentas prontas, feitos para sua empresa vender mais, atender melhor e ficar organizada.
 - Instagram: https://www.instagram.com/fulcre.br/
+- LinkedIn: https://www.linkedin.com/company/fulcre-br/
 - Site: https://fulcre.com.br/
 - Contato: contato@fulcre.com.br | WhatsApp +55 11 96313-1588
 - Endereço: Rua Guilherme Florence, 186, Campo Limpo, São Paulo/SP, 05797-320
